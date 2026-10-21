@@ -1,1 +1,5 @@
 Welcome to the aim-pro-eu.github.io wiki!
+
+## Table of contents
+
+1. [[Présentation]]
